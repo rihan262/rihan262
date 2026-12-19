@@ -1,4 +1,10 @@
-## Hi there 👋
+My Official Website
+
+Welcome to my personal website.
+
+Based in Kinniya, Sri Lanka.
+
+More updates coming soon.# Hi there 👋
 
 <!--
 **rihan262/rihan262** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
